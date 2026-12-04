@@ -237,4 +237,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/nishisharmaa11/Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/nishisharmaa11/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
